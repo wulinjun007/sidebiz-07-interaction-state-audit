@@ -1,0 +1,60 @@
+{
+ "signup_asis": {
+  "states": 4,
+  "shortest_paths": 4,
+  "simple_paths": 4,
+  "reachable": 4,
+  "issues": [
+   {
+    "state": "loading",
+    "rule": "no_timeout",
+    "msg": "加载态没有超时转移"
+   },
+   {
+    "state": "loading",
+    "rule": "no_error",
+    "msg": "加载态没有失败/错误转移"
+   },
+   {
+    "state": "modal",
+    "rule": "dead_end",
+    "msg": "非终态但没有任何出口"
+   },
+   {
+    "state": "modal",
+    "rule": "no_back",
+    "msg": "浮层没有关闭/返回"
+   },
+   {
+    "state": "done",
+    "rule": "dead_end",
+    "msg": "非终态但没有任何出口"
+   },
+   {
+    "state": "*",
+    "rule": "no_error_state",
+    "msg": "整个流程没有错误态"
+   }
+  ]
+ },
+ "signup_fixed": {
+  "states": 7,
+  "shortest_paths": 7,
+  "simple_paths": 7,
+  "reachable": 7,
+  "issues": []
+ },
+ "graph_exports": [
+  "TestModel",
+  "adjacencyMapToArray",
+  "createShortestPathsGen",
+  "createSimplePathsGen",
+  "createTestModel",
+  "getAdjacencyMap",
+  "getPathsFromEvents",
+  "getShortestPaths",
+  "getSimplePaths",
+  "joinPaths",
+  "toDirectedGraph"
+ ]
+}

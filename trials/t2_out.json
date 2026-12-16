@@ -1,0 +1,83 @@
+{
+ "branches": {
+  "normal": {
+   "reached": "done",
+   "exits": 0
+  },
+  "timeout": {
+   "waited_ms": 6000,
+   "still_loading": true
+  },
+  "error": {
+   "still_loading": true,
+   "page_errors": 1
+  },
+  "modal": {
+   "still_open_after_esc_and_backdrop": true
+  }
+ },
+ "findings": [
+  {
+   "sev": "P1",
+   "state": "done",
+   "rule": "dead_end",
+   "evidence": "成功页 0 个链接/按钮"
+  },
+  {
+   "sev": "P0",
+   "state": "loading",
+   "rule": "no_timeout",
+   "evidence": "请求挂起 6 s 后仍是加载态，无提示无重试"
+  },
+  {
+   "sev": "P0",
+   "state": "loading",
+   "rule": "no_error",
+   "evidence": "接口 500 后停在加载态（未捕获异常 1 个）"
+  },
+  {
+   "sev": "P1",
+   "state": "modal",
+   "rule": "no_back",
+   "evidence": "Esc 和点击遮罩都关不掉须知浮层"
+  },
+  {
+   "sev": "P1",
+   "state": "form",
+   "rule": "a11y:color-contrast",
+   "evidence": "1 个节点"
+  },
+  {
+   "sev": "P2",
+   "state": "form",
+   "rule": "a11y:landmark-one-main",
+   "evidence": "1 个节点"
+  },
+  {
+   "sev": "P2",
+   "state": "form",
+   "rule": "a11y:region",
+   "evidence": "1 个节点"
+  }
+ ],
+ "axe": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "nodes": 1
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "nodes": 1
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "nodes": 1
+  }
+ ],
+ "seconds": 8.986,
+ "playwright": "1.66.0",
+ "axe_core": "4.14.1"
+}

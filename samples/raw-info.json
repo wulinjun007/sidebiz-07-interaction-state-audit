@@ -1,0 +1,218 @@
+{
+ "statelyai/xstate": {
+  "full": "statelyai/xstate",
+  "sha": "3d47cfc",
+  "date": "2026-12-16",
+  "stars": 30659,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "State machines, statecharts, and actors for complex logic"
+ },
+ "microsoft/playwright": {
+  "full": "microsoft/playwright",
+  "sha": "63ea496",
+  "date": "2026-12-16",
+  "stars": 102677,
+  "lic": "Apache-2.0",
+  "archived": "false",
+  "desc": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Fire"
+ },
+ "dequelabs/axe-core": {
+  "full": "dequelabs/axe-core",
+  "sha": "2c38c3e",
+  "date": "2026-12-15",
+  "stars": 8030,
+  "lic": "MPL-2.0",
+  "archived": "false",
+  "desc": "Accessibility engine for automated Web UI testing"
+ },
+ "googlechrome/lighthouse": {
+  "full": "GoogleChrome/lighthouse",
+  "sha": "566d761",
+  "date": "2026-12-16",
+  "stars": 31382,
+  "lic": "Apache-2.0",
+  "archived": "false",
+  "desc": "Automated auditing, performance metrics, and best practices for the web."
+ },
+ "pa11y/pa11y": {
+  "full": "pa11y/pa11y",
+  "sha": "5c3b418",
+  "date": "2026-11-01",
+  "stars": 4615,
+  "lic": "LGPL-3.0",
+  "archived": "false",
+  "desc": "Pa11y is your automated accessibility testing pal"
+ },
+ "storybookjs/storybook": {
+  "full": "storybookjs/storybook",
+  "sha": "046e175",
+  "date": "2026-12-16",
+  "stars": 91975,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Storybook is the industry standard workshop for building, documenting, and testing UI comp"
+ },
+ "browser-use/browser-use": {
+  "full": "browser-use/browser-use",
+  "sha": "68dd14f",
+  "date": "2026-12-16",
+  "stars": 123685,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2,"
+ },
+ "microsoft/playwright-mcp": {
+  "full": "microsoft/playwright-mcp",
+  "sha": "5b6f4fc",
+  "date": "2026-12-15",
+  "stars": 41133,
+  "lic": "Apache-2.0",
+  "archived": "false",
+  "desc": "Playwright MCP server"
+ },
+ "web-infra-dev/midscene": {
+  "full": "web-infra-dev/midscene",
+  "sha": "85688eb",
+  "date": "2026-12-15",
+  "stars": 15977,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Use the UI like a user. E2E testing in natural language."
+ },
+ "browserbase/stagehand": {
+  "full": "browserbase/stagehand",
+  "sha": "4bbd176",
+  "date": "2026-12-16",
+  "stars": 26343,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "The SDK to extract data and interact with any site on the web. Get started with Claude Cod"
+ },
+ "skyvern-ai/skyvern": {
+  "full": "Skyvern-AI/skyvern",
+  "sha": "ce18992",
+  "date": "2026-12-16",
+  "stars": 23699,
+  "lic": "AGPL-3.0",
+  "archived": "false",
+  "desc": "Automate browser based workflows with AI"
+ },
+ "garris/backstopjs": {
+  "full": "garris/BackstopJS",
+  "sha": "a11d365",
+  "date": "2026-09-08",
+  "stars": 7210,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Catch CSS curve balls."
+ },
+ "mermaid-js/mermaid": {
+  "full": "mermaid-js/mermaid",
+  "sha": "bfd30bd",
+  "date": "2026-12-16",
+  "stars": 91533,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner "
+ },
+ "rrweb-io/rrweb": {
+  "full": "rrweb-io/rrweb",
+  "sha": "ec5822d",
+  "date": "2026-12-10",
+  "stars": 20560,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "record and replay the web"
+ },
+ "posthog/posthog": {
+  "full": "PostHog/posthog",
+  "sha": "91bf421",
+  "date": "2026-12-09",
+  "stars": 41597,
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": ":hedgehog: PostHog is the leading platform for building self-driving products. Our develop"
+ },
+ "dubzzz/fast-check": {
+  "full": "dubzzz/fast-check",
+  "sha": "a7b05c5",
+  "date": "2026-12-16",
+  "stars": 5439,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Property based testing framework for JavaScript (like QuickCheck) written in TypeScript"
+ },
+ "langchain-ai/langgraph": {
+  "full": "langchain-ai/langgraph",
+  "sha": "7e673f6",
+  "date": "2026-12-16",
+  "stars": 46399,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Build resilient agents."
+ },
+ "promptfoo/promptfoo": {
+  "full": "promptfoo/promptfoo",
+  "sha": "deffcca",
+  "date": "2026-12-16",
+  "stars": 28510,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI."
+ },
+ "microsoft/omniparser": {
+  "full": "microsoft/OmniParser",
+  "sha": "a255114",
+  "date": "2026-11-25",
+  "stars": 25684,
+  "lic": "CC-BY-4.0",
+  "archived": "false",
+  "desc": "A simple screen parsing tool towards pure vision based GUI agent"
+ },
+ "reg-viz/reg-suit": {
+  "full": "reg-viz/reg-suit",
+  "sha": "5c09c8e",
+  "date": "2026-03-16",
+  "stars": 1312,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": ":recycle: Visual Regression Testing tool"
+ },
+ "ollama/ollama": {
+  "full": "ollama/ollama",
+  "sha": "d7cb22e",
+  "date": "2026-12-16",
+  "stars": 190395,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and ot"
+ },
+ "berriai/litellm": {
+  "full": "BerriAI/litellm",
+  "sha": "4616ce2",
+  "date": "2026-12-16",
+  "stars": 65154,
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (o"
+ },
+ "cypress-io/cypress": {
+  "full": "cypress-io/cypress",
+  "sha": "4bb4d7e",
+  "date": "2026-12-16",
+  "stars": 51070,
+  "lic": "MIT",
+  "archived": "false",
+  "desc": "Fast, easy and reliable testing for anything that runs in a browser."
+ },
+ "openreplay/openreplay": {
+  "full": "openreplay/openreplay",
+  "sha": "8188407",
+  "date": "2026-12-11",
+  "stars": 13300,
+  "lic": "NOASSERTION",
+  "archived": "false",
+  "desc": "Session replay, cobrowsing and product analytics you can self-host. Best for reproducing i"
+ }
+}

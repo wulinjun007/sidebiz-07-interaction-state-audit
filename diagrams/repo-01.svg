@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="web-infra-dev/midscene 结构图" font-family="PingFang SC,Noto Sans SC,Microsoft YaHei,sans-serif">
+<rect width="720" height="300" fill="#e8efea"/>
+<rect x="0" y="0" width="720" height="44" fill="#24384d"/>
+<text x="18" y="28" fill="#e8efea" font-size="15" font-weight="600">#01  web-infra-dev/midscene</text>
+<text x="702" y="28" fill="#c9d6ce" font-size="12" text-anchor="end" font-family="IBM Plex Mono,ui-monospace,monospace">85688eb · 2026-12-15</text>
+<rect x="18" y="62" width="156" height="104" fill="#f5f8f5" stroke="#b9c8bf"/>
+<text x="28" y="82" fill="#24384d" font-size="12" font-weight="700">客户端</text>
+<text x="28" y="102" fill="#1f2d3d" font-size="12">Node +</text>
+<text x="28" y="119" fill="#1f2d3d" font-size="12">Playwright/Puppeteer</text>
+<text x="28" y="136" fill="#1f2d3d" font-size="12">或 Chrome 插件</text>
+<path d="M176 114 l14 0 m-5 -5 l5 5 l-5 5" stroke="#1f2d3d" fill="none" stroke-width="1.4"/>
+<rect x="194" y="62" width="156" height="104" fill="#f5f8f5" stroke="#b9c8bf"/>
+<text x="204" y="82" fill="#24384d" font-size="12" font-weight="700">推理</text>
+<text x="204" y="102" fill="#1f2d3d" font-size="12">远程 VL 模型或本地</text>
+<text x="204" y="119" fill="#1f2d3d" font-size="12">VL 服务</text>
+<path d="M352 114 l14 0 m-5 -5 l5 5 l-5 5" stroke="#1f2d3d" fill="none" stroke-width="1.4"/>
+<rect x="370" y="62" width="156" height="104" fill="#f5f8f5" stroke="#b9c8bf"/>
+<text x="380" y="82" fill="#24384d" font-size="12" font-weight="700">交接</text>
+<text x="380" y="102" fill="#1f2d3d" font-size="12">HTML 回放报告</text>
+<path d="M528 114 l14 0 m-5 -5 l5 5 l-5 5" stroke="#1f2d3d" fill="none" stroke-width="1.4"/>
+<rect x="546" y="62" width="156" height="104" fill="#f5f8f5" stroke="#b9c8bf"/>
+<text x="556" y="82" fill="#24384d" font-size="12" font-weight="700">存储</text>
+<text x="556" y="102" fill="#1f2d3d" font-size="12">本地 midscene_run 目</text>
+<text x="556" y="119" fill="#1f2d3d" font-size="12">录</text>
+<rect x="18" y="182" width="50" height="22" fill="none" stroke="#3d5a73"/>
+<text x="25" y="197" fill="#3d5a73" font-size="12" font-family="IBM Plex Mono,ui-monospace,monospace">aiAct</text>
+<rect x="76.0" y="182" width="64" height="22" fill="none" stroke="#3d5a73"/>
+<text x="83.0" y="197" fill="#3d5a73" font-size="12" font-family="IBM Plex Mono,ui-monospace,monospace">aiQuery</text>
+<rect x="148.4" y="182" width="72" height="22" fill="none" stroke="#3d5a73"/>
+<text x="155.4" y="197" fill="#3d5a73" font-size="12" font-family="IBM Plex Mono,ui-monospace,monospace">aiAssert</text>
+<rect x="228.0" y="182" width="57" height="22" fill="none" stroke="#3d5a73"/>
+<text x="235.0" y="197" fill="#3d5a73" font-size="12" font-family="IBM Plex Mono,ui-monospace,monospace">report</text>
+<text x="18" y="232" fill="#4f5d6b" font-size="11">适配 34/40</text>
+<rect x="18" y="240" width="120" height="8" fill="#d6e1da"/><rect x="18" y="240" width="102" height="8" fill="#24384d"/>
+<text x="158" y="232" fill="#4f5d6b" font-size="11">协同 27/30</text>
+<rect x="158" y="240" width="120" height="8" fill="#d6e1da"/><rect x="158" y="240" width="108" height="8" fill="#24384d"/>
+<text x="298" y="232" fill="#4f5d6b" font-size="11">追踪 15/20</text>
+<rect x="298" y="240" width="120" height="8" fill="#d6e1da"/><rect x="298" y="240" width="90" height="8" fill="#24384d"/>
+<text x="438" y="232" fill="#4f5d6b" font-size="11">维护 9/10</text>
+<rect x="438" y="240" width="120" height="8" fill="#d6e1da"/><rect x="438" y="240" width="108" height="8" fill="#24384d"/>
+<text x="590" y="250" fill="#1f2d3d" font-size="26" font-weight="700" font-family="IBM Plex Mono,ui-monospace,monospace">85</text>
+<rect x="560" y="262" width="142" height="26" fill="none" stroke="#b42318" stroke-width="2" transform="rotate(-3 631 275)"/>
+<text x="631" y="280" fill="#b42318" font-size="13" font-weight="700" text-anchor="middle" transform="rotate(-3 631 275)">实测受限</text>
+<text x="18" y="282" fill="#4f5d6b" font-size="11">★15977 · MIT</text>
+</svg>

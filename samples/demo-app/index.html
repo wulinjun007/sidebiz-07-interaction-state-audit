@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>Demo：AI 速成的报名小应用（故意留缺陷）</title>
+<style>body{font:15px sans-serif;margin:40px}.s{display:none}.s.on{display:block}.spin{width:24px;height:24px;border:3px solid #ccc;border-top-color:#333;border-radius:50%;animation:r 1s linear infinite}@keyframes r{to{transform:rotate(360deg)}}#modal{position:fixed;inset:0;background:rgba(0,0,0,.4)}#modal div{background:#fff;margin:20vh auto;width:280px;padding:20px}</style></head><body>
+<section class="s on" id="form"><h1>活动报名</h1><input id="name" placeholder="姓名"><input id="phone" placeholder="手机号"><div id="go" onclick="submitForm()" style="background:#999;color:#eee;padding:8px;width:80px">提交</div><a href="#" onclick="showModal()">查看须知</a></section>
+<section class="s" id="loading"><div class="spin"></div><p>提交中…</p></section>
+<section class="s" id="done"><h2>报名成功</h2><p>我们会联系你。</p></section>
+<div id="modal" class="s"><div><p>报名须知：……</p></div></div>
+<script>
+function show(id){document.querySelectorAll('section.s').forEach(function(x){x.classList.toggle('on',x.id===id)})}
+function showModal(){document.getElementById('modal').classList.add('on')}
+function submitForm(){show('loading');fetch('api/submit.json').then(function(r){return r.json()}).then(function(){show('done')});}
+</script></body></html>
